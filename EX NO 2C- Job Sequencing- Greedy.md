@@ -1,6 +1,6 @@
 
 # EX 2C Job Sequencing using Greedy Approach
-## DATE: 26.9.25
+## DATE: 19.12.26
 ## AIM:
 To write a Java program to for given constraints.
 Given an integer array nums and an integer k, return the number of pairs (i, j) where i < j such that |nums[i] - nums[j]| == k.
@@ -42,8 +42,8 @@ Your goal is to maximize total profit while completing the maximum number of job
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMA DHARSHINI N
+Register Number: 212223220034
 */
 import java.util.*;
 
